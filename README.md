@@ -1,4 +1,4 @@
-# Progamming Project #2 
+# Programming Project #2 
 Shifan Rashid, Oriana Hernandez, and Kaden Sawyer
 
 Simple Bulleting Board Using Socket Programming. Part 1 (public board) and part 2 (5 private groups) are in the same program, so a user can use both without reconnecting. 
