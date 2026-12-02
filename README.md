@@ -22,7 +22,7 @@ If you do not have a JDK, you can download one (Temurin) at https://adoptium.net
 1. First start the server (default port 5000, or give a port from 1024 to 65535). It stays running and waits for clients. to stop; Ctrl+C
 
 ````
-java BulletingServer 5000
+java BulletinServer 5000
 ````
 
 2. Open a new terminal window for each user and start a client:
@@ -43,3 +43,11 @@ The commands are the ones listed in the assignment. For additional information o
 ```
 %help
 ```
+
+## Issues Encountered and What we did to Fix it
+
+The client displayed “ Disconnected from the server ” after login and
+whenever a user entered `%groups`, even though the connection remained
+active. We traced this to a missing `break` statement in the `case "GROUPS"` block
+of `ServerListener.printReply()`. This as a result, printed the disconnect message. Adding the missing `break` fixed
+the issue.
