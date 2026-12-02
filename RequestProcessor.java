@@ -44,7 +44,6 @@ public final class RequestProcessor {
                 disconnect(client);
                 client.send("OK|EXIT");
                 return false;
-            // Part 2: case "GROUPS"
             default:
                 client.send("ERR|" + requestType + "|BAD_REQUEST");
                 return true;
