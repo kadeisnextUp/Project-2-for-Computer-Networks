@@ -10,8 +10,6 @@
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.util.concurrent.BlockingQueue;
-import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
 
 public final class ServerListener implements Runnable {
     /** put on the reply queue when the server closes the connection. */
@@ -21,7 +19,6 @@ public final class ServerListener implements Runnable {
     private final BlockingQueue<String> replyQueue;
     /** true right after a JOIN reply, so the "recent posts" heading only prints if posts follow. */
     private boolean awaitingRecentPosts = false;
-    private final Map<String, String> groupNames = new ConcurrentHashMap<>();
 
     public ServerListener(BufferedReader fromServer, BlockingQueue<String> replyQueue) {
         this.fromServer = fromServer;
