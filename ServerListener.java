@@ -21,7 +21,6 @@ public final class ServerListener implements Runnable {
     private final BlockingQueue<String> replyQueue;
     /** true right after a JOIN reply, so the "recent posts" heading only prints if posts follow. */
     private boolean awaitingRecentPosts = false;
-    //1.2 ADITTION
     private final Map<String, String> groupNames = new ConcurrentHashMap<>();
 
     public ServerListener(BufferedReader fromServer, BlockingQueue<String> replyQueue) {
@@ -99,6 +98,7 @@ public final class ServerListener implements Runnable {
                 System.out.println("  3: OperatingSystems");
                 System.out.println("  4: SoftwareEngineering");
                 System.out.println("  5: RandomTopics");
+                break;
             case "EXIT":
                 System.out.println("Disconnected from the server.");
                 break;
