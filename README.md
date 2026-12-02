@@ -38,7 +38,7 @@ java BulletinClient
 ````
 
 ## Notes
-The commands are the ones listed in the assignment. For additional information on how to use each command you can type: 
+The commands are the ones listed in the assignment. For additional information on how to use each command you can type the following command on the client side: 
 
 ```
 %help
